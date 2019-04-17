@@ -1,0 +1,8 @@
+Welcome to the fcitx-qt5 wiki!
+
+Please help!
+
+Getting below error if try to do make
+
+fcitx-qt5-master/platforminputcontext/qtkey.cpp:25:28: fatal error: X11/XF86keysym.h: No such file or directory
+
